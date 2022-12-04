@@ -7,3 +7,5 @@ Na de analysefase, ben ik verder gegaan naar de ontwerpfase. Tijdens de ontwerpf
 2. carusel 2
  ![carousel design](https://github.com/Yasser-Slaymen/lose-your-head-the-client-case/blob/main/wiki/WhatsApp%20Image%202022-12-03%20at%2012.14.13%20PM.jpeg)
 * Hierbij bedenk ik om meer informatie te laten zien. in dit manier de gebruiker weing tijd spenderen aan informatie zoeken
+
+#### [Link naar figma desing](https://www.figma.com/file/NWqrGdwBoYAHWm6FrqO0VW/we-love-web?t=aKuXf5rq5RPOFpwE-0)
