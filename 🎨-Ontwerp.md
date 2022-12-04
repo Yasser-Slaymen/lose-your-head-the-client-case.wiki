@@ -1,1 +1,2 @@
-## schetsen
+Na de analysefase, ben ik verder gegaan naar de ontwerpfase. Tijdens de ontwerpfase, ik heb paar sites op internet gekeken om inspiratie te hebben, Rekening houden met de fdnd huis style. verder begin ik met schetsen op papieren en ook gebruik figma.
+### Papieren schetsen
