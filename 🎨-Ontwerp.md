@@ -1,2 +1,4 @@
 Na de analysefase, ben ik verder gegaan naar de ontwerpfase. Tijdens de ontwerpfase, ik heb paar sites op internet gekeken om inspiratie te hebben, Rekening houden met de fdnd huis style. verder begin ik met schetsen op papieren en ook gebruik figma.
 ### Papieren schetsen
+1. [carousel](https://github.com/Yasser-Slaymen/lose-your-head-the-client-case/blob/main/wiki/WhatsApp%20Image%202022-12-03%20at%2012.14.13%20PM%20(1).jpeg)
+* Hierbij wil ik alle informatie in one plek neerzetten. De doel van dit design dat de gebruiker hoef niet veel zoeken naar wat hij wilt.
