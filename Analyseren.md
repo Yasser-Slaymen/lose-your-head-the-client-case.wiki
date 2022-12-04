@@ -1,1 +1,1 @@
-# zoeken Doel groep
+Tijdens de analysefase, Ik heb met opdrachtgever(docenten) over de inhoud van  deze site. Vervolgens heb ik op internet zoeken (programma fdnd) gezocht om beeld te bouwen, verder zoeken naar de doelgroep die de site gaan gebruiken. Ik plaatste mezelf in de schoenen van de gebruiker en  vroeg me af wat ik van deze site wilde en welke informatie ik moest vinden. Hierbij weet ik wat zijn de belangrijkste punten waar ik op moet letten.
