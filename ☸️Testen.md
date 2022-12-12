@@ -5,5 +5,4 @@ Na de bouwfase, ben ik verder gegaan naar de testfase. Tijdens de testfase heb i
 Hierdoor was mijn score  100 .
 * ### Accissbility
 Hierdoor was mijn score  100 .
-![1](https://github.com/Yasser-Slaymen/lose-your-head-the-client-case/blob/main/wiki/Screenshot%20(74).png)
-
+![test](https://github.com/Yasser-Slaymen/lose-your-head-the-client-case/blob/main/wiki/Html%20valdate.png)
