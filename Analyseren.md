@@ -17,3 +17,5 @@ Tijdens de analysefase, Ik heb met opdrachtgever(docenten) over de inhoud van  d
 * Minder compatibiliteit: SvelteKit is nog niet zo compatibel met oudere browsers en platformen als sommige andere frameworks.
 * Minder ervaring: omdat het een nieuw framework is, zijn er minder developers met ervaring in het gebruik ervan, waardoor het moeilijker kan zijn om 
   hulp te krijgen bij het oplossen van problemen.
+## Een headless CMS (content management systeem)
+ze kan helpen bij het beheren van content die wordt gebruikt door meerdere applicaties of websites. In tegenstelling tot een traditioneel, monolithisch CMS dat zowel de front-end als de back-end van een website beheert, richt een headless CMS zich alleen op de back-end en stelt de content beschikbaar via API's (application programming interfaces) waarmee front-end developers toegang kunnen krijgen tot de content. Hierdoor kan een headless CMS worden gebruikt voor meerdere websites of applicaties, zoals een website, een mobiele app, een chatbot of een stemassistent, zonder dat de content hoeft te worden opnieuw ingevoerd.
